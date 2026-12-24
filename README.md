@@ -1,5 +1,4 @@
 # Sub-10 µs Analog DC Arc Fault Detector for 800 V EV/BESS 
----
 ## Overview
 
 Series DC arc faults on 800 V electric-vehicle (EV) and battery energy storage system (BESS) buses do not have current zero-crossings to self-extinguish. This project presents an all-analog DC arc fault detection chain simulated in **LTspice** to target sub-10 µs latency without ADC sampling or DSP overhead.
