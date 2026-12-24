@@ -23,7 +23,7 @@ Series DC arc faults on 800 V electric-vehicle (EV) and battery energy storage s
 | **HVDC / Arc Detector Schematic** | ![HDVC Circuit](HDVC_ckt.jpeg) |
 | **Bus Voltage at Arc Node (`V(n007)`)** | ![Bus Voltage Arc Node Output](Bus_voltage_arc_node_op.jpeg) |
 | **Bandpass Filter Output (`V(n004)`)** | ![Bandpass Filter Output](Bandpass_filter_output.jpeg) |
-| **Envelope Detector Output (`V(n013)`)** | ![Envelope Detector Output](Envelope_detector.jpeg) |
+| **Envelope Detector Output (`V(n013)`)** | ![Envelope Detector Output](Envelope_detector_output.jpeg) |
 
 ---
 
